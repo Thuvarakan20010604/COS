@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "CustomerOrderSystem.Infrastructure/1.0.0": {
+        "dependencies": {
+          "CustomerOrderSystem.Application": "1.0.0",
+          "CustomerOrderSystem.Domain": "1.0.0"
+        },
+        "runtime": {
+          "CustomerOrderSystem.Infrastructure.dll": {}
+        }
+      },
+      "CustomerOrderSystem.Application/1.0.0": {
+        "dependencies": {
+          "CustomerOrderSystem.Domain": "1.0.0"
+        },
+        "runtime": {
+          "CustomerOrderSystem.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "CustomerOrderSystem.Domain/1.0.0": {
+        "runtime": {
+          "CustomerOrderSystem.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CustomerOrderSystem.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CustomerOrderSystem.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CustomerOrderSystem.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,15 @@
+C:\Users\User\CustomerOrderSystem\CustomerOrderSystem.Application\obj\Debug\net10.0\CustomerOrderSystem.Application.csproj.AssemblyReference.cache
+C:\Users\User\CustomerOrderSystem\CustomerOrderSystem.Application\obj\Debug\net10.0\CustomerOrderSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\CustomerOrderSystem\CustomerOrderSystem.Application\obj\Debug\net10.0\CustomerOrderSystem.Application.AssemblyInfoInputs.cache
+C:\Users\User\CustomerOrderSystem\CustomerOrderSystem.Application\obj\Debug\net10.0\CustomerOrderSystem.Application.AssemblyInfo.cs
+C:\Users\User\CustomerOrderSystem\CustomerOrderSystem.Application\obj\Debug\net10.0\CustomerOrderSystem.Application.csproj.CoreCompileInputs.cache
+C:\Users\User\CustomerOrderSystem\CustomerOrderSystem.Application\bin\Debug\net10.0\CustomerOrderSystem.Application.deps.json
+C:\Users\User\CustomerOrderSystem\CustomerOrderSystem.Application\bin\Debug\net10.0\CustomerOrderSystem.Application.dll
+C:\Users\User\CustomerOrderSystem\CustomerOrderSystem.Application\bin\Debug\net10.0\CustomerOrderSystem.Application.pdb
+C:\Users\User\CustomerOrderSystem\CustomerOrderSystem.Application\bin\Debug\net10.0\CustomerOrderSystem.Domain.dll
+C:\Users\User\CustomerOrderSystem\CustomerOrderSystem.Application\bin\Debug\net10.0\CustomerOrderSystem.Domain.pdb
+C:\Users\User\CustomerOrderSystem\CustomerOrderSystem.Application\obj\Debug\net10.0\Customer.B1001C1E.Up2Date
+C:\Users\User\CustomerOrderSystem\CustomerOrderSystem.Application\obj\Debug\net10.0\CustomerOrderSystem.Application.dll
+C:\Users\User\CustomerOrderSystem\CustomerOrderSystem.Application\obj\Debug\net10.0\refint\CustomerOrderSystem.Application.dll
+C:\Users\User\CustomerOrderSystem\CustomerOrderSystem.Application\obj\Debug\net10.0\CustomerOrderSystem.Application.pdb
+C:\Users\User\CustomerOrderSystem\CustomerOrderSystem.Application\obj\Debug\net10.0\ref\CustomerOrderSystem.Application.dll
